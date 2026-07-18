@@ -1,0 +1,6 @@
+flask
+opencv-contrib-python-headless
+numpy
+google-genai
+fastapi
+uvicorn
